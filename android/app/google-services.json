@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "550431939766",
+    "project_id": "niyyah-a5e29",
+    "storage_bucket": "niyyah-a5e29.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:550431939766:android:3010c56cf1e982fe215a17",
+        "android_client_info": {
+          "package_name": "com.fahim.niyah"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAeVyPJCfHKjGK3nqLP6kRW_AX_tD6zG1Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
